@@ -1,10 +1,23 @@
 {
-  "name": "Soilerr Organics – Batch Tracker",
-  "short_name": "Soilerr Tracker",
+  "name": "Soilerr Organics Tracker",
+  "short_name": "Soilerr",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f4ec",
-  "theme_color": "#1f5a38",
-  "description": "Offline-first batch, drum, material and quality tracker for Soilerr Organics.",
-  "icons": []
+  "background_color": "#0B2417",
+  "theme_color": "#0B2417",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
